@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pricing Table</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    body {
+        background: #f4f4f4;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        padding: 20px;
+    }
+
+    .pricing-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 25px;
+        max-width: 1000px;
+        width: 100%;
+    }
+
+    .pricing-card {
+        background: #fff;
+        padding: 30px;
+        text-align: center;
+        border-radius: 15px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        transition: 0.3s ease;
+    }
+
+    .pricing-card:hover {
+        transform: translateY(-10px);
+    }
+
+    .pricing-card h2 {
+        margin-bottom: 15px;
+        color: #333;
+    }
+
+    .price {
+        font-size: 40px;
+        font-weight: bold;
+        margin: 20px 0;
+        color: #007bff;
+    }
+
+    .pricing-card ul {
+        list-style: none;
+        margin: 20px 0;
+    }
+
+    .pricing-card ul li {
+        padding: 10px 0;
+        border-bottom: 1px solid #eee;
+    }
+
+    .btn {
+        display: inline-block;
+        margin-top: 20px;
+        padding: 12px 25px;
+        background: #007bff;
+        color: white;
+        text-decoration: none;
+        border-radius: 8px;
+        transition: 0.3s;
+    }
+
+    .btn:hover {
+        background: #0056b3;
+    }
+
+    /* Highlighted Plan */
+    .featured {
+        background: #007bff;
+        color: white;
+        transform: scale(1.05);
+    }
+
+    .featured h2,
+    .featured .price,
+    .featured ul li {
+        color: white;
+    }
+
+    .featured .btn {
+        background: white;
+        color: #007bff;
+        font-weight: bold;
+    }
+
+    .featured .btn:hover {
+        background: #f0f0f0;
+    }
+</style>
+</head>
+<body>
+
+<div class="pricing-container">
+
+    <div class="pricing-card">
+        <h2>Basic</h2>
+        <div class="price">$9/mo</div>
+        <ul>
+            <li>1 Website</li>
+            <li>10 GB Storage</li>
+            <li>Email Support</li>
+        </ul>
+        <a href="#" class="btn">Choose Plan</a>
+    </div>
+
+    <div class="pricing-card featured">
+        <h2>Pro</h2>
+        <div class="price">$29/mo</div>
+        <ul>
+            <li>10 Websites</li>
+            <li>100 GB Storage</li>
+            <li>Priority Support</li>
+        </ul>
+        <a href="#" class="btn">Choose Plan</a>
+    </div>
+
+    <div class="pricing-card">
+        <h2>Premium</h2>
+        <div class="price">$49/mo</div>
+        <ul>
+            <li>Unlimited Websites</li>
+            <li>500 GB Storage</li>
+            <li>24/7 Support</li>
+        </ul>
+        <a href="#" class="btn">Choose Plan</a>
+    </div>
+
+</div>
+
+</body>
+</html>
